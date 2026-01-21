@@ -39,7 +39,7 @@ The core deep learning model is a fine-tuned ResNet18 trained on the Brain Tumor
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/maclinx7/brain-tumor-mri-classification.git
+git clone https://github.com/maclin-oss/brain-tumor-mri-classification.git
 ```
 ```bash
 cd brain-tumor-mri-classification
